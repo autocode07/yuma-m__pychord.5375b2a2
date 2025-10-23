@@ -37,22 +37,6 @@ class Quality:
         """ Get name of quality """
         return self._quality
 
-    def get_components(self, root='C', visible=False):
-        """ Get components of chord quality
-
-        :param str root: the root note of the chord
-        :param bool visible: returns the name of notes if True
-        :rtype: list[str|int]
-        :return: components of chord quality
-        """
-        root_val = note_to_val(root)
-        components = [v + root_val for v in self.components]
-
-        if visible:
-            components = [val_to_note(c, scale=root) for c in components]
-
-        return components
-
     def append_on_chord(self, on_chord, root):
         """ Append on chord
 
