@@ -87,13 +87,6 @@ class Chord:
             # then set the root to 0
             def get_diatonic_chord(chord):
                 uninverted = []
-                for note in chord:
-                    if not uninverted:
-                        uninverted.append(note)
-                    elif note > uninverted[-1]:
-                        uninverted.append(note)
-                    else:
-                        uninverted.append(note + 12)
                 uninverted = [x - uninverted[0] for x in uninverted]
                 return uninverted
 
