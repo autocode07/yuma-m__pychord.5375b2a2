@@ -91,9 +91,9 @@ class Chord:
                     if not uninverted:
                         uninverted.append(note)
                     elif note > uninverted[-1]:
-                        uninverted.append(note)
-                    else:
                         uninverted.append(note + 12)
+                    else:
+                        uninverted.append(note)
                 uninverted = [x - uninverted[0] for x in uninverted]
                 return uninverted
 
